@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pontus Frogger</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>🟢 Hjälp Pontus få sin födelsedagstårta!</h1>
+    <p class="hint">Använd piltangenterna för att hjälpa Pontus över vägen till sin födelsedagtårta. Undvik bilarna!</p>
+
+    <canvas id="game" width="600" height="540" aria-label="Pontus Frogger spel"></canvas>
+
+    <section class="panel">
+      <div><strong>Poäng:</strong> <span id="score">0</span></div>
+      <div><strong>Försök kvar:</strong> <span id="lives">3</span></div>
+      <button id="restart" title="Starta om">Starta om</button>
+    </section>
+
+    <details>
+      <summary>Tangenter & tips</summary>
+      <ul>
+        <li>Flytta Pontus med piltangenterna. Det kan vara litet wonky</li>
+        <li>Målet är tårtan högst upp. När Pontus når tårtan ökar poängen.</li>
+        <li>Blir Pontus träffad av en bil förlorar du ett liv.</li>
+      </ul>
+    </details>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
